@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "character": "Rock Lee",
+    "anime": "Naruto",
+    "category": "superacao",
+    "quote_pt": "Se você não acredita em si mesmo, não há futuro para você. Acredite em você mesmo, não no você que os outros enxergam — em você que você enxerga em si mesmo.",
+    "quote_en": "If you don't believe in yourself, there's no future for you. Believe in yourself, not in the you that others see — in the you that you see in yourself.",
+    "quote_es": "Si no crees en ti mismo, no hay futuro para ti. Cree en ti mismo, no en el tú que los demás ven — en el tú que tú mismo ves.",
+    "quote_ja": "自分を信じなければ、未来はない。他人が見るあなたではなく、あなた自身が見るあなたを信じなさい。"
+  },
+  {
+    "id": 2,
+    "character": "Itachi Uchiha",
+    "anime": "Naruto",
+    "category": "lideranca",
+    "quote_pt": "As pessoas vivem apoiadas em suas certezas. Você acredita que pode atrasar a morte? Errado. Aquele que conquista a si mesmo não tem medo da morte.",
+    "quote_en": "People live supporting themselves on their certainties. Do you think you can delay death? Wrong. Those who conquer themselves don't fear death.",
+    "quote_es": "Las personas viven apoyándose en sus certezas. ¿Crees que puedes retrasar la muerte? Incorrecto. Quienes se conquistan a sí mismos no temen a la muerte.",
+    "quote_ja": "人は確信に支えられて生きている。死を遅らせられると思うか？違う。自分自身に打ち勝つ者は死を恐れない。"
+  },
+  {
+    "id": 3,
+    "character": "Naruto Uzumaki",
+    "anime": "Naruto",
+    "category": "superacao",
+    "quote_pt": "Eu nunca desisto, independentemente da situação — essa é a minha maneira do ninja!",
+    "quote_en": "I never give up, no matter what the situation — that's my ninja way!",
+    "quote_es": "¡Nunca me rindo, independientemente de la situación — ese es mi camino ninja!",
+    "quote_ja": "どんな状況でも諦めない、それが俺の忍道だ！"
+  },
+  {
+    "id": 4,
+    "character": "Kakashi Hatake",
+    "anime": "Naruto",
+    "category": "amizade",
+    "quote_pt": "Aqueles que abandonam seus amigos são piores do que lixo.",
+    "quote_en": "Those who abandon their friends are worse than scum.",
+    "quote_es": "Los que abandonan a sus amigos son peores que basura.",
+    "quote_ja": "仲間を見捨てる奴はゴミ以下だ。"
+  },
+  {
+    "id": 5,
+    "character": "Might Guy",
+    "anime": "Naruto",
+    "category": "disciplina",
+    "quote_pt": "A juventude não é apenas sobre idade — é sobre nunca desistir e sempre dar o seu melhor!",
+    "quote_en": "Youth is not just about age — it's about never giving up and always giving your best!",
+    "quote_es": "¡La juventud no es solo sobre la edad — es sobre nunca rendirse y siempre dar lo mejor de ti!",
+    "quote_ja": "青春とは年齢だけではない。諦めず、常にベストを尽くすことだ！"
+  },
+  {
+    "id": 6,
+    "character": "Monkey D. Luffy",
+    "anime": "One Piece",
+    "category": "amizade",
+    "quote_pt": "Não importa o que aconteça, eu vou proteger meus amigos!",
+    "quote_en": "No matter what happens, I'll protect my friends!",
+    "quote_es": "¡No importa lo que pase, protegeré a mis amigos!",
+    "quote_ja": "何があっても仲間は守る！"
+  },
+  {
+    "id": 7,
+    "character": "Roronoa Zoro",
+    "anime": "One Piece",
+    "category": "disciplina",
+    "quote_pt": "Nada aconteceu. E se algo aconteceu, pode esquecer.",
+    "quote_en": "Nothing happened. And if something did, just forget about it.",
+    "quote_es": "No pasó nada. Y si algo pasó, olvídalo.",
+    "quote_ja": "何も起きていない。もし何かあったとしても、忘れろ。"
+  },
+  {
+    "id": 8,
+    "character": "Nico Robin",
+    "anime": "One Piece",
+    "category": "superacao",
+    "quote_pt": "Eu quero viver! Leve-me ao mar! Ele é meu lugar no mundo!",
+    "quote_en": "I want to live! Take me out to sea! It is my place in the world!",
+    "quote_es": "¡Quiero vivir! ¡Llévame al mar! ¡Es mi lugar en el mundo!",
+    "quote_ja": "生きたい！海へ連れて行って！あそこが私の居場所！"
+  },
+  {
+    "id": 9,
+    "character": "Whitebeard",
+    "anime": "One Piece",
+    "category": "lideranca",
+    "quote_pt": "Um homem não chora pelas riquezas que deixou para trás. Chora pelos companheiros que não pôde salvar.",
+    "quote_en": "A man doesn't cry for the riches he left behind. He cries for the companions he couldn't save.",
+    "quote_es": "Un hombre no llora por las riquezas que dejó atrás. Llora por los compañeros que no pudo salvar.",
+    "quote_ja": "男は残した財宝のために泣くのではない。救えなかった仲間のために泣くのだ。"
+  },
+  {
+    "id": 10,
+    "character": "Edward Elric",
+    "anime": "Fullmetal Alchemist: Brotherhood",
+    "category": "superacao",
+    "quote_pt": "Um ser humano que não luta, perde.",
+    "quote_en": "A human being who doesn't fight, loses.",
+    "quote_es": "Un ser humano que no lucha, pierde.",
+    "quote_ja": "戦わない人間は、負ける。"
+  },
+  {
+    "id": 11,
+    "character": "Roy Mustang",
+    "anime": "Fullmetal Alchemist: Brotherhood",
+    "category": "lideranca",
+    "quote_pt": "Dias chuvosos me deixam irritado.",
+    "quote_en": "Rain makes me sad.",
+    "quote_es": "Los días lluviosos me ponen de mal humor.",
+    "quote_ja": "雨の日はイライラする。"
+  },
+  {
+    "id": 12,
+    "character": "Alphonse Elric",
+    "anime": "Fullmetal Alchemist: Brotherhood",
+    "category": "amizade",
+    "quote_pt": "A razão pela qual não consigo deixar as pessoas sofrendo é porque não consigo fingir que não as vejo.",
+    "quote_en": "The reason I can't leave people suffering is because I can't pretend I don't see them.",
+    "quote_es": "La razón por la que no puedo dejar a las personas sufriendo es porque no puedo fingir que no las veo.",
+    "quote_ja": "苦しんでいる人を見捨てられないのは、見えないふりができないからだ。"
+  },
+  {
+    "id": 13,
+    "character": "Izuku Midoriya",
+    "anime": "My Hero Academia",
+    "category": "superacao",
+    "quote_pt": "Você pode chamar de escapismo ou o que quiser, mas eu me preocupo com os heróis que lutam a sério.",
+    "quote_en": "You can call it an escape, or whatever you like, but I care about heroes who fight seriously.",
+    "quote_es": "Puedes llamarlo escapismo o lo que quieras, pero me importan los héroes que luchan en serio.",
+    "quote_ja": "逃げとでも何とでも呼んでくれ、でも俺は本気で戦うヒーローが大事だ。"
+  },
+  {
+    "id": 14,
+    "character": "All Might",
+    "anime": "My Hero Academia",
+    "category": "lideranca",
+    "quote_pt": "Eu sou aqui!",
+    "quote_en": "I am here!",
+    "quote_es": "¡Estoy aquí!",
+    "quote_ja": "私が来た！"
+  },
+  {
+    "id": 15,
+    "character": "Shoto Todoroki",
+    "anime": "My Hero Academia",
+    "category": "superacao",
+    "quote_pt": "Pode ser que meu dom venha do meu pai, mas meu suor é meu.",
+    "quote_en": "My quirk may come from my father, but my sweat is my own.",
+    "quote_es": "Mi quirk puede venir de mi padre, pero mi sudor es mío.",
+    "quote_ja": "個性は父からもらったかもしれないが、汗は俺のものだ。"
+  },
+  {
+    "id": 16,
+    "character": "Katsuki Bakugo",
+    "anime": "My Hero Academia",
+    "category": "disciplina",
+    "quote_pt": "Como você espera superar alguém que não desiste nunca?",
+    "quote_en": "How do you expect to surpass someone who never gives up?",
+    "quote_es": "¿Cómo esperas superar a alguien que nunca se rinde?",
+    "quote_ja": "絶対に諦めない奴をどうやって超えるんだ？"
+  },
+  {
+    "id": 17,
+    "character": "Levi Ackerman",
+    "anime": "Attack on Titan",
+    "category": "lideranca",
+    "quote_pt": "O que você chama de desespero é simplesmente uma ignorância barata.",
+    "quote_en": "What you call despair is simply cheap ignorance.",
+    "quote_es": "Lo que llamas desesperación es simplemente ignorancia barata.",
+    "quote_ja": "あなたが絶望と呼ぶものは、単なる安っぽい無知だ。"
+  },
+  {
+    "id": 18,
+    "character": "Erwin Smith",
+    "anime": "Attack on Titan",
+    "category": "lideranca",
+    "quote_pt": "Avance! Neste dia, nós vamos morder a nuca do destino!",
+    "quote_en": "Advance! On this day, we will bite into the nape of fate!",
+    "quote_es": "¡Avancen! ¡En este día, morderemos la nuca del destino!",
+    "quote_ja": "進め！今日こそ、俺たちは運命の首筋に噛みつく！"
+  },
+  {
+    "id": 19,
+    "character": "Eren Yeager",
+    "anime": "Attack on Titan",
+    "category": "superacao",
+    "quote_pt": "Se você não luta, não pode vencer. Mesmo que perca, você tem que lutar!",
+    "quote_en": "If you don't fight, you can't win. Even if you lose, you have to fight!",
+    "quote_es": "¡Si no luchas, no puedes ganar. Incluso si pierdes, tienes que luchar!",
+    "quote_ja": "戦わなければ勝てない。たとえ負けても、戦わなければ！"
+  },
+  {
+    "id": 20,
+    "character": "Historia Reiss",
+    "anime": "Attack on Titan",
+    "category": "superacao",
+    "quote_pt": "Vou viver uma vida da qual não me envergonhe.",
+    "quote_en": "I'll live a life I won't be ashamed of.",
+    "quote_es": "Viviré una vida de la que no me avergüence.",
+    "quote_ja": "恥じない人生を生きる。"
+  },
+  {
+    "id": 21,
+    "character": "Goku",
+    "anime": "Dragon Ball Z",
+    "category": "superacao",
+    "quote_pt": "Poder vem em resposta ao aprimoramento do espírito.",
+    "quote_en": "Power comes in response to a need, not a desire. You have to create that need.",
+    "quote_es": "El poder viene en respuesta a la mejora del espíritu.",
+    "quote_ja": "力は心の高まりに応じて生まれる。欲望からではない。その必要を生み出さなければならない。"
+  },
+  {
+    "id": 22,
+    "character": "Vegeta",
+    "anime": "Dragon Ball Z",
+    "category": "disciplina",
+    "quote_pt": "Meu orgulho é mais importante do que minha vida.",
+    "quote_en": "My pride is more important than my life.",
+    "quote_es": "Mi orgullo es más importante que mi vida.",
+    "quote_ja": "俺のプライドは命より大切だ。"
+  },
+  {
+    "id": 23,
+    "character": "Piccolo",
+    "anime": "Dragon Ball Z",
+    "category": "amizade",
+    "quote_pt": "Proteger as pessoas que você ama — é para isso que um guerreiro luta.",
+    "quote_en": "Protecting the people you love — that's what a warrior fights for.",
+    "quote_es": "Proteger a las personas que amas — para eso lucha un guerrero.",
+    "quote_ja": "愛する人を守ること、それが戦士の戦う理由だ。"
+  },
+  {
+    "id": 24,
+    "character": "Killua Zoldyck",
+    "anime": "Hunter x Hunter",
+    "category": "amizade",
+    "quote_pt": "Fazer amigos é uma das coisas mais difíceis do mundo. Mas mantê-los é ainda mais difícil.",
+    "quote_en": "Making friends is one of the hardest things in the world. But keeping them is even harder.",
+    "quote_es": "Hacer amigos es una de las cosas más difíciles del mundo. Pero mantenerlos es aún más difícil.",
+    "quote_ja": "友達を作るのは世界で最も難しいことの一つ。でも友達を維持するのはさらに難しい。"
+  },
+  {
+    "id": 25,
+    "character": "Gon Freecss",
+    "anime": "Hunter x Hunter",
+    "category": "superacao",
+    "quote_pt": "Não sei qual é a resposta certa. Mas devo continuar avançando.",
+    "quote_en": "I don't know what the right answer is. But I must keep moving forward.",
+    "quote_es": "No sé cuál es la respuesta correcta. Pero debo seguir avanzando.",
+    "quote_ja": "正しい答えが何かわからない。でも前に進み続けなければならない。"
+  },
+  {
+    "id": 26,
+    "character": "Kurapika",
+    "anime": "Hunter x Hunter",
+    "category": "luto",
+    "quote_pt": "Meus olhos vermelhos são a prova do ódio que carrego pela morte do meu clã.",
+    "quote_en": "My red eyes are proof of the hatred I carry for the death of my clan.",
+    "quote_es": "Mis ojos rojos son prueba del odio que cargo por la muerte de mi clan.",
+    "quote_ja": "俺の赤い瞳は、一族の死への憎しみの証だ。"
+  },
+  {
+    "id": 27,
+    "character": "Netero",
+    "anime": "Hunter x Hunter",
+    "category": "disciplina",
+    "quote_pt": "Quanto mais você pratica, mais distante o topo parece.",
+    "quote_en": "The more you practice, the farther the top seems.",
+    "quote_es": "Cuanto más practicas, más lejos parece la cima.",
+    "quote_ja": "練習すればするほど、頂上が遠くなっていく。"
+  },
+  {
+    "id": 28,
+    "character": "Light Yagami",
+    "anime": "Death Note",
+    "category": "lideranca",
+    "quote_pt": "Serei o deus de um mundo novo.",
+    "quote_en": "I'll be the god of a new world.",
+    "quote_es": "Seré el dios de un nuevo mundo.",
+    "quote_ja": "俺が新世界の神となる。"
+  },
+  {
+    "id": 29,
+    "character": "L Lawliet",
+    "anime": "Death Note",
+    "category": "disciplina",
+    "quote_pt": "Mentir às vezes é necessário. Mas aprender a discernir quando é necessário — isso é sabedoria.",
+    "quote_en": "Lying sometimes is necessary. But learning to discern when it is — that is wisdom.",
+    "quote_es": "A veces mentir es necesario. Pero aprender a discernir cuándo es necesario — eso es sabiduría.",
+    "quote_ja": "時には嘘をつくことも必要だ。でもそれがいつ必要かを見極めること、それが知恵だ。"
+  },
+  {
+    "id": 30,
+    "character": "Rem",
+    "anime": "Re:Zero",
+    "category": "amizade",
+    "quote_pt": "Quando você sorri, parece que o sol que desapareceu para sempre voltou a brilhar.",
+    "quote_en": "When you smile, it seems like the sun that had disappeared forever has returned to shine.",
+    "quote_es": "Cuando sonríes, parece que el sol que había desaparecido para siempre ha vuelto a brillar.",
+    "quote_ja": "あなたが笑うと、永遠に消えたと思っていた太陽がまた輝き始めるみたい。"
+  },
+  {
+    "id": 31,
+    "character": "Subaru Natsuki",
+    "anime": "Re:Zero",
+    "category": "superacao",
+    "quote_pt": "Às vezes o melhor que você pode fazer é sobreviver ao dia.",
+    "quote_en": "Sometimes the best you can do is survive the day.",
+    "quote_es": "A veces lo mejor que puedes hacer es sobrevivir al día.",
+    "quote_ja": "時には、その日を生き延びることが最善のことだ。"
+  },
+  {
+    "id": 32,
+    "character": "Emilia",
+    "anime": "Re:Zero",
+    "category": "amizade",
+    "quote_pt": "Não precisa ser forte o tempo todo. É tudo bem pedir ajuda.",
+    "quote_en": "You don't have to be strong all the time. It's okay to ask for help.",
+    "quote_es": "No tienes que ser fuerte todo el tiempo. Está bien pedir ayuda.",
+    "quote_ja": "いつも強くいなくていい。助けを求めていいんだよ。"
+  },
+  {
+    "id": 33,
+    "character": "Jiraiya",
+    "anime": "Naruto",
+    "category": "luto",
+    "quote_pt": "Enquanto ainda há amor neste mundo, ainda há esperança.",
+    "quote_en": "As long as there is still love in this world, there is still hope.",
+    "quote_es": "Mientras haya amor en este mundo, aún hay esperanza.",
+    "quote_ja": "この世に愛がある限り、まだ希望がある。"
+  },
+  {
+    "id": 34,
+    "character": "Obito Uchiha",
+    "anime": "Naruto",
+    "category": "luto",
+    "quote_pt": "No mundo dos ninjas, aqueles que não cumprem as regras são considerados escória. Mas aqueles que abandonam seus amigos são piores do que escória.",
+    "quote_en": "In the world of ninjas, those who break the rules are scum. But those who abandon their friends are worse than scum.",
+    "quote_es": "En el mundo de los ninjas, los que rompen las reglas son escoria. Pero los que abandonan a sus amigos son peores que escoria.",
+    "quote_ja": "忍の世界でルールを破る者はゴミ。しかし仲間を見捨てる者はゴミ以下だ。"
+  },
+  {
+    "id": 35,
+    "character": "Shanks",
+    "anime": "One Piece",
+    "category": "lideranca",
+    "quote_pt": "Proteja o que você preza, mesmo que isso machuque seus braços.",
+    "quote_en": "Protect what you cherish, even if it hurts your arms.",
+    "quote_es": "Protege lo que valoras, incluso si eso duele tus brazos.",
+    "quote_ja": "たとえ腕が傷ついても、大切なものを守れ。"
+  },
+  {
+    "id": 36,
+    "character": "Vinsmoke Sanji",
+    "anime": "One Piece",
+    "category": "disciplina",
+    "quote_pt": "Não existe um prato que não possa ser preparado com o suficiente de determinação.",
+    "quote_en": "There is no dish that cannot be prepared with enough determination.",
+    "quote_es": "No hay plato que no pueda prepararse con suficiente determinación.",
+    "quote_ja": "十分な決意があれば作れない料理はない。"
+  },
+  {
+    "id": 37,
+    "character": "Brook",
+    "anime": "One Piece",
+    "category": "luto",
+    "quote_pt": "Mesmo que eu esteja morto, minha música viverá para sempre.",
+    "quote_en": "Even though I am dead, my music will live forever.",
+    "quote_es": "Aunque esté muerto, mi música vivirá para siempre.",
+    "quote_ja": "たとえ死んでも、俺の音楽は永遠に生き続ける。"
+  },
+  {
+    "id": 38,
+    "character": "Boa Hancock",
+    "anime": "One Piece",
+    "category": "lideranca",
+    "quote_pt": "A força e a beleza são sinônimos de poder.",
+    "quote_en": "Strength and beauty are synonymous with power.",
+    "quote_es": "La fuerza y la belleza son sinónimos de poder.",
+    "quote_ja": "強さと美しさはパワーの同義語だ。"
+  },
+  {
+    "id": 39,
+    "character": "Winry Rockbell",
+    "anime": "Fullmetal Alchemist: Brotherhood",
+    "category": "amizade",
+    "quote_pt": "Chore quando tiver que chorar — e depois lute por aquilo que acredita!",
+    "quote_en": "Cry when you have to — and then fight for what you believe in!",
+    "quote_es": "¡Llora cuando tengas que llorar — y después lucha por lo que crees!",
+    "quote_ja": "泣くべき時は泣いて、それから信じるもののために戦え！"
+  },
+  {
+    "id": 40,
+    "character": "Izumi Curtis",
+    "anime": "Fullmetal Alchemist: Brotherhood",
+    "category": "disciplina",
+    "quote_pt": "Um. Tudo é um. Nada é tudo. Isso é a alquimia.",
+    "quote_en": "One. All is one. Nothing is all. That is alchemy.",
+    "quote_es": "Uno. Todo es uno. Nada es todo. Eso es la alquimia.",
+    "quote_ja": "一。全ては一。何もないは全て。それが錬金術だ。"
+  },
+  {
+    "id": 41,
+    "character": "Tanjiro Kamado",
+    "anime": "Demon Slayer",
+    "category": "superacao",
+    "quote_pt": "Não importa quão difícil seja, continue avançando! Porque você tem pessoas que dependem de você.",
+    "quote_en": "No matter how hard it is, keep moving forward! Because you have people depending on you.",
+    "quote_es": "¡No importa cuán difícil sea, sigue avanzando! Porque hay personas que dependen de ti.",
+    "quote_ja": "どんなに辛くても、前に進め！あなたに頼っている人がいるから。"
+  },
+  {
+    "id": 42,
+    "character": "Rengoku Kyojuro",
+    "anime": "Demon Slayer",
+    "category": "lideranca",
+    "quote_pt": "Coração ardente! Prossiga, Tanjiro! Proteja o que é precioso!",
+    "quote_en": "Burn bright! Move forward, Tanjiro! Protect what is precious!",
+    "quote_es": "¡Corazón ardiente! ¡Avanza, Tanjiro! ¡Protege lo que es precioso!",
+    "quote_ja": "炎の心！進め、炭治郎！大切なものを守れ！"
+  },
+  {
+    "id": 43,
+    "character": "Shinobu Kocho",
+    "anime": "Demon Slayer",
+    "category": "luto",
+    "quote_pt": "Não tenho forças como minha irmã, então aprendi a usar veneno.",
+    "quote_en": "I don't have the strength my sister had, so I learned to use poison.",
+    "quote_es": "No tengo la fuerza de mi hermana, así que aprendí a usar veneno.",
+    "quote_ja": "姉のような力はないから、毒を使うことを覚えた。"
+  },
+  {
+    "id": 44,
+    "character": "Giyuu Tomioka",
+    "anime": "Demon Slayer",
+    "category": "disciplina",
+    "quote_pt": "Aqueles que não sabem sofrer não serão capazes de encontrar a felicidade verdadeira.",
+    "quote_en": "Those who don't know how to suffer won't be able to find true happiness.",
+    "quote_es": "Los que no saben sufrir no serán capaces de encontrar la verdadera felicidad.",
+    "quote_ja": "苦しみを知らない者は、本当の幸せを見つけられない。"
+  },
+  {
+    "id": 45,
+    "character": "Zenitsu Agatsuma",
+    "anime": "Demon Slayer",
+    "category": "superacao",
+    "quote_pt": "Mesmo que me mate, não vou deixar de respirar enquanto meu coração ainda bate.",
+    "quote_en": "Even if it kills me, I won't stop breathing as long as my heart still beats.",
+    "quote_es": "Aunque me mate, no dejaré de respirar mientras mi corazón siga latiendo.",
+    "quote_ja": "たとえ死んでも、心臓が動いている限り息をやめない。"
+  },
+  {
+    "id": 46,
+    "character": "Mikasa Ackerman",
+    "anime": "Attack on Titan",
+    "category": "amizade",
+    "quote_pt": "Este mundo é cruel. Mas também é muito bonito.",
+    "quote_en": "This world is cruel. But it is also very beautiful.",
+    "quote_es": "Este mundo es cruel. Pero también es muy hermoso.",
+    "quote_ja": "この世界は残酷だ。でも、とても美しくもある。"
+  },
+  {
+    "id": 47,
+    "character": "Armin Arlert",
+    "anime": "Attack on Titan",
+    "category": "lideranca",
+    "quote_pt": "Aquele que não sacrifica nada não pode mudar nada.",
+    "quote_en": "One who cannot sacrifice anything cannot change anything.",
+    "quote_es": "Quien no puede sacrificar nada, no puede cambiar nada.",
+    "quote_ja": "何も犠牲にできない者には、何も変えられない。"
+  },
+  {
+    "id": 48,
+    "character": "Hange Zoë",
+    "anime": "Attack on Titan",
+    "category": "disciplina",
+    "quote_pt": "Conhecimento é poder. Não tenha medo de explorar o desconhecido.",
+    "quote_en": "Knowledge is power. Don't be afraid to explore the unknown.",
+    "quote_es": "El conocimiento es poder. No tengas miedo de explorar lo desconocido.",
+    "quote_ja": "知識は力だ。未知を探ることを恐れるな。"
+  },
+  {
+    "id": 49,
+    "character": "Thorfinn",
+    "anime": "Vinland Saga",
+    "category": "luto",
+    "quote_pt": "Você não tem inimigos. Ninguém tem o direito de tirar a vida de ninguém.",
+    "quote_en": "You have no enemies. No one has the right to take another person's life.",
+    "quote_es": "No tienes enemigos. Nadie tiene el derecho de quitarle la vida a nadie.",
+    "quote_ja": "敵などいない。誰も他人の命を奪う権利はない。"
+  },
+  {
+    "id": 50,
+    "character": "Askeladd",
+    "anime": "Vinland Saga",
+    "category": "lideranca",
+    "quote_pt": "Um guerreiro sem nada a defender é apenas um assassino.",
+    "quote_en": "A warrior with nothing to protect is just a killer.",
+    "quote_es": "Un guerrero sin nada que defender es solo un asesino.",
+    "quote_ja": "守るものがない戦士はただの殺し屋だ。"
+  },
+  {
+    "id": 51,
+    "character": "Senku Ishigami",
+    "anime": "Dr. Stone",
+    "category": "disciplina",
+    "quote_pt": "A ciência é toda questão de verificação.",
+    "quote_en": "Science is all about verification.",
+    "quote_es": "La ciencia tiene que ver con la verificación.",
+    "quote_ja": "科学は検証が全てだ。"
+  },
+  {
+    "id": 52,
+    "character": "Chrome",
+    "anime": "Dr. Stone",
+    "category": "superacao",
+    "quote_pt": "Mesmo que o obstáculo pareça impossível, sempre há uma solução científica.",
+    "quote_en": "Even if the obstacle seems impossible, there is always a scientific solution.",
+    "quote_es": "Aunque el obstáculo parezca imposible, siempre hay una solución científica.",
+    "quote_ja": "たとえ障害が不可能に見えても、必ず科学的な解決策がある。"
+  },
+  {
+    "id": 53,
+    "character": "Rimuru Tempest",
+    "anime": "That Time I Got Reincarnated as a Slime",
+    "category": "amizade",
+    "quote_pt": "Líderes não ficam em cima. Eles ficam ao lado de quem precisam proteger.",
+    "quote_en": "Leaders don't stand on top. They stand beside those they need to protect.",
+    "quote_es": "Los líderes no están encima. Están al lado de quienes necesitan proteger.",
+    "quote_ja": "リーダーは上に立つのではない。守るべき者の隣に立つのだ。"
+  },
+  {
+    "id": 54,
+    "character": "Kirito",
+    "anime": "Sword Art Online",
+    "category": "superacao",
+    "quote_pt": "Se você se esquivar de uma luta para salvar sua vida, o que obtém é uma vida que só pode escapar.",
+    "quote_en": "If you dodge a fight to save your life, what you get is a life that can only run away.",
+    "quote_es": "Si evades una pelea para salvar tu vida, lo que obtienes es una vida que solo puede escapar.",
+    "quote_ja": "命を救うために戦いを避けると、逃げることしかできない人生が残る。"
+  },
+  {
+    "id": 55,
+    "character": "Asuna Yuuki",
+    "anime": "Sword Art Online",
+    "category": "amizade",
+    "quote_pt": "A morte não é algo pelo qual devemos nos arrepender se vivermos sem arrependimentos.",
+    "quote_en": "Death is not something we should regret if we live without regrets.",
+    "quote_es": "La muerte no es algo de lo que debamos arrepentirnos si vivimos sin arrepentimientos.",
+    "quote_ja": "後悔なく生きれば、死は悔やむものではない。"
+  },
+  {
+    "id": 56,
+    "character": "Yukino Yukinoshita",
+    "anime": "My Teen Romantic Comedy SNAFU",
+    "category": "lideranca",
+    "quote_pt": "Não peça por coisas que você não merece. Trabalhe até merecê-las.",
+    "quote_en": "Don't ask for things you don't deserve. Work until you deserve them.",
+    "quote_es": "No pidas cosas que no mereces. Trabaja hasta merecerlas.",
+    "quote_ja": "値しないものを求めるな。値するまで働け。"
+  },
+  {
+    "id": 57,
+    "character": "Hachiman Hikigaya",
+    "anime": "My Teen Romantic Comedy SNAFU",
+    "category": "disciplina",
+    "quote_pt": "A coisa mais conveniente no mundo é o arrependimento.",
+    "quote_en": "The most convenient thing in the world is regret.",
+    "quote_es": "Lo más conveniente en el mundo es el arrepentimiento.",
+    "quote_ja": "世界で最も都合のいいものは後悔だ。"
+  },
+  {
+    "id": 58,
+    "character": "Shiroe",
+    "anime": "Log Horizon",
+    "category": "lideranca",
+    "quote_pt": "Um verdadeiro líder lidera não por posição, mas pelo exemplo que dá.",
+    "quote_en": "A true leader leads not by position, but by the example they set.",
+    "quote_es": "Un verdadero líder no lidera por posición, sino por el ejemplo que da.",
+    "quote_ja": "真のリーダーは地位ではなく、自ら示す模範によってリードする。"
+  },
+  {
+    "id": 59,
+    "character": "Simon",
+    "anime": "Gurren Lagann",
+    "category": "superacao",
+    "quote_pt": "Quem diabos você acha que sou? Sou Simon, o Perfurador! Meu espírito é o espírito que perfura o céu!",
+    "quote_en": "Who the hell do you think I am? I'm Simon the Digger! My spirit is the spirit that drills through the heavens!",
+    "quote_es": "¿Quién diablos crees que soy? ¡Soy Simon el Excavador! ¡Mi espíritu es el espíritu que perfora el cielo!",
+    "quote_ja": "俺が誰だと思ってんだ？穴を掘るシモンだ！俺の魂は天を突き破る魂だ！"
+  },
+  {
+    "id": 60,
+    "character": "Kamina",
+    "anime": "Gurren Lagann",
+    "category": "lideranca",
+    "quote_pt": "Não acredite no você que acredita em mim. Acredite no você que acredita em si mesmo!",
+    "quote_en": "Don't believe in yourself who believes in me. Believe in yourself who believes in himself!",
+    "quote_es": "¡No creas en ti mismo que cree en mí. ¡Cree en ti mismo que cree en sí mismo!",
+    "quote_ja": "俺を信じるお前を信じるな。お前自身を信じろ！"
+  },
+  {
+    "id": 61,
+    "character": "Yoko Littner",
+    "anime": "Gurren Lagann",
+    "category": "luto",
+    "quote_pt": "As pessoas são fortes quando têm algo a proteger.",
+    "quote_en": "People are strong when they have something to protect.",
+    "quote_es": "Las personas son fuertes cuando tienen algo que proteger.",
+    "quote_ja": "守るものがある時、人は強くなる。"
+  },
+  {
+    "id": 62,
+    "character": "Spike Spiegel",
+    "anime": "Cowboy Bebop",
+    "category": "disciplina",
+    "quote_pt": "Vejo apenas um olho, mas vejo tudo.",
+    "quote_en": "I see only one eye, but I see everything.",
+    "quote_es": "Veo solo un ojo, pero lo veo todo.",
+    "quote_ja": "見える目は一つだが、すべてが見える。"
+  },
+  {
+    "id": 63,
+    "character": "Faye Valentine",
+    "anime": "Cowboy Bebop",
+    "category": "luto",
+    "quote_pt": "Meu passado foi apagado. Construo cada dia sobre o que ainda tenho.",
+    "quote_en": "My past was erased. I build each day on what I still have.",
+    "quote_es": "Mi pasado fue borrado. Construyo cada día sobre lo que todavía tengo.",
+    "quote_ja": "私の過去は消された。でも今残っているものでその日を積み上げる。"
+  }
+]

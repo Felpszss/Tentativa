@@ -1,0 +1,74 @@
+{
+  "app": {
+    "name": "¡Avance!",
+    "tagline": "Inspírate cada día"
+  },
+  "onboarding": {
+    "title": "¡Bienvenido a Avance!",
+    "subtitle": "Citas diarias de anime basadas en tu estado emocional",
+    "selectMood": "¿Cómo te sientes hoy?",
+    "continue": "Continuar",
+    "skip": "Omitir"
+  },
+  "categories": {
+    "superacao": "Superación",
+    "disciplina": "Disciplina",
+    "luto": "Duelo & Reflexión",
+    "lideranca": "Liderazgo",
+    "amizade": "Amistad"
+  },
+  "categoryDescriptions": {
+    "superacao": "Supera tus límites y alcanza nuevas alturas",
+    "disciplina": "Construye hábitos y mantén el enfoque",
+    "luto": "Encuentra fuerza en las pérdidas y reflexiones",
+    "lideranca": "Inspira y guía a quienes te rodean",
+    "amizade": "Celebra los lazos que nos unen"
+  },
+  "home": {
+    "dailyQuote": "Cita del Día",
+    "streak": "racha",
+    "days": "días",
+    "day": "día",
+    "bookmark": "Guardar",
+    "share": "Compartir",
+    "bookmarked": "Guardado",
+    "from": "de",
+    "category": "Categoría"
+  },
+  "settings": {
+    "title": "Configuración",
+    "language": "Idioma",
+    "category": "Categoría preferida",
+    "notifications": "Notificaciones",
+    "notificationTime": "Hora de notificación",
+    "about": "Acerca de",
+    "version": "Versión",
+    "developer": "Desarrollador",
+    "reset": "Restablecer preferencias",
+    "resetConfirm": "¿Estás seguro de que deseas restablecer todas las preferencias?",
+    "yes": "Sí",
+    "no": "No"
+  },
+  "languages": {
+    "pt": "Português",
+    "en": "English",
+    "es": "Español",
+    "ja": "日本語"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Ocurrió un error",
+    "retry": "Intentar de nuevo",
+    "close": "Cerrar",
+    "save": "Guardar",
+    "cancel": "Cancelar"
+  },
+  "widget": {
+    "title": "Cita de Hoy",
+    "tapToOpen": "Toca para abrir la app"
+  },
+  "about": {
+    "description": "¡Avance! entrega citas diarias de anime para inspirarte y motivarte según tu estado emocional.",
+    "madeWith": "Hecho con ❤️ para amantes del anime"
+  }
+}

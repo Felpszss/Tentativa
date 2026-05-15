@@ -1,0 +1,70 @@
+{
+  "expo": {
+    "name": "Avance!",
+    "slug": "avance-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D0D0D"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.avance.animequotes"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0D0D0D"
+      },
+      "package": "com.avance.animequotes",
+      "permissions": [
+        "RECEIVE_BOOT_COMPLETED",
+        "FOREGROUND_SERVICE",
+        "SCHEDULE_EXACT_ALARM",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#C9A84C",
+          "sounds": []
+        }
+      ],
+      "expo-localization",
+      [
+        "react-native-android-widget",
+        {
+          "widgetTaskHandler": "./src/widget/WidgetTaskHandler",
+          "widgets": [
+            {
+              "name": "QuoteWidget",
+              "label": "Avance! Daily Quote",
+              "description": "Shows today's anime quote based on your selected mood",
+              "previewImage": "./assets/widget-preview.png",
+              "minWidth": "250dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 2,
+              "updatePeriodMillis": 0
+            }
+          ]
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "avance-anime-quotes"
+      }
+    }
+  }
+}
